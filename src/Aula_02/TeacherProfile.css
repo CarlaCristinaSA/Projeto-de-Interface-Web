@@ -1,0 +1,89 @@
+:root {
+  --pink-50: #fff4fa;
+  --pink-100: #ffe4f2;
+  --pink-200: #ffc9e4;
+  --pink-300: #ff9fce;
+  --pink-500: #e7549f;
+  --pink-700: #b93777;
+  --text-main: #5c2a4a;
+  --text-soft: #7a4966;
+}
+
+.teacher-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  width: 230px;
+  min-height: 360px;
+  padding: 22px 20px 18px;
+  gap: 14px;
+
+  background: linear-gradient(180deg, var(--pink-50) 0%, #ffffff 100%);
+  border: 1px solid var(--pink-200);
+  border-top: 6px solid var(--pink-500);
+  border-radius: 16px;
+  box-shadow: 0 10px 22px rgba(183, 55, 119, 0.16), 0 2px 6px rgba(92, 42, 74, 0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.teacher-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 28px rgba(183, 55, 119, 0.2), 0 4px 10px rgba(92, 42, 74, 0.14);
+}
+
+.teacher-title {
+  width: 100%;
+  text-align: center;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--pink-200);
+}
+
+.teacher-title h2 {
+  margin: 0;
+  font-family: "Playfair Display", serif;
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--pink-700);
+  letter-spacing: 0.02em;
+  text-transform: capitalize;
+}
+
+.teacher-photo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.teacher-photo img {
+  width: 118px;
+  height: 118px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #ffffff;
+  outline: 4px solid var(--pink-300);
+  outline-offset: 3px;
+  box-shadow: 0 6px 14px rgba(183, 55, 119, 0.2);
+}
+
+.teacher-description {
+  width: 100%;
+  padding-top: 4px;
+}
+
+.teacher-description p {
+  margin: 0;
+  font-size: 0.9rem;
+  font-weight: 400;
+  color: var(--text-soft);
+  line-height: 1.65;
+  text-align: center;
+}
+
+@media (max-width: 640px) {
+  .teacher-card {
+    width: 100%;
+    max-width: 300px;
+    min-height: auto;
+  }
+}

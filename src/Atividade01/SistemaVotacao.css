@@ -1,0 +1,94 @@
+.votacao-container {
+	min-height: 100vh;
+	padding: 32px 20px 48px;
+	background:
+		radial-gradient(circle at top left, rgba(255, 209, 220, 0.45), transparent 30%),
+		radial-gradient(circle at top right, rgba(255, 239, 186, 0.45), transparent 28%),
+		linear-gradient(180deg, #fff9fb 0%, #fff1f7 100%);
+	font-family: Arial, Helvetica, sans-serif;
+	position: relative;
+	overflow: hidden;
+}
+
+.votacao-container::before,
+.votacao-container::after {
+	content: "";
+	position: absolute;
+	width: 180px;
+	height: 180px;
+	border-radius: 50%;
+	background: rgba(255, 192, 203, 0.18);
+	filter: blur(8px);
+	z-index: 0;
+}
+
+.votacao-container::before {
+	top: 24px;
+	right: -40px;
+}
+
+.votacao-container::after {
+	left: -60px;
+	bottom: 80px;
+}
+
+.votacao-container h1 {
+	margin: 0 0 8px;
+	text-align: center;
+	color: #7a4f5d;
+	font-size: 2rem;
+	position: relative;
+	z-index: 1;
+}
+
+.votacao-container p {
+	margin: 0 0 28px;
+	text-align: center;
+	color: #8c6b78;
+	position: relative;
+	z-index: 1;
+}
+
+.cards-area {
+	display: flex;
+	justify-content: center;
+	flex-wrap: wrap;
+	gap: 24px;
+	position: relative;
+	z-index: 1;
+}
+
+.botoes {
+	display: flex;
+	justify-content: center;
+	flex-wrap: wrap;
+	gap: 14px;
+	margin-top: 28px;
+	position: relative;
+	z-index: 1;
+}
+
+.botoes button {
+	border: none;
+	border-radius: 999px;
+	padding: 12px 20px;
+	min-width: 130px;
+	background: linear-gradient(180deg, #ffd6e4 0%, #ffb8cf 100%);
+	color: #6f3d51;
+	font-weight: 700;
+	font-size: 0.95rem;
+	box-shadow: 0 8px 18px rgba(180, 95, 124, 0.2);
+	cursor: pointer;
+	transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+}
+
+.botoes button:hover {
+	transform: translateY(-2px);
+	box-shadow: 0 12px 22px rgba(180, 95, 124, 0.28);
+	filter: brightness(1.02);
+}
+
+.botoes button:active {
+	transform: translateY(0);
+	box-shadow: 0 6px 14px rgba(180, 95, 124, 0.18);
+}
